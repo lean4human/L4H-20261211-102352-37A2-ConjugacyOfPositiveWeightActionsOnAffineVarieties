@@ -1,0 +1,129 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $X$ and $Y$ be affine varieties over $\\mathbb C$, equipped with algebraic multiplicative group actions $\\alpha:\\mathbb C^\\times\\to\\operatorname{Aut}(X)$ and $\\beta:\\mathbb C^\\times\\to\\operatorname{Aut}(Y)$ with strictly positive weights and finitely many fixed points each.",
+      "id": "source-question-intro",
+      "lean_fragment": "∀ (A B : Type) [CommRing A] [CommRing B]\n    [Algebra ℂ A] [Algebra ℂ B] [Nontrivial A] [Nontrivial B]\n    [IsReduced A] [IsReduced B]\n    [Algebra.FiniteType ℂ A] [Algebra.FiniteType ℂ B]\n    (gA : ℕ → Submodule ℂ A) (gB : ℕ → Submodule ℂ B)\n    [GradedAlgebra gA] [GradedAlgebra gB]\n    (α : ℂˣ →* (A ≃ₐ[ℂ] A)) (β : ℂˣ →* (B ≃ₐ[ℂ] B)),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "If $X\\cong Y$ as varieties, does there exist an isomorphism of varieties $\\phi:X\\to Y$ such that the subgroups $\\operatorname{Im}(\\alpha)$ and $\\phi^{-1}\\operatorname{Im}(\\beta)\\phi$ are conjugate in $\\operatorname{Aut}(X)$?",
+      "id": "source-question-conditional",
+      "lean_fragment": "Nonempty (B ≃ₐ[ℂ] A) →\n    ∃ (φ : B ≃ₐ[ℂ] A) (h : A ≃ₐ[ℂ] A),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The varieties are nonempty reduced affine varieties of finite type over $\\mathbb C$.",
+      "id": "variety-domain-assumptions",
+      "lean_fragment": "[IsReduced A] [IsReduced B]\n    [Algebra.FiniteType ℂ A] [Algebra.FiniteType ℂ B]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "In coordinate-ring terms, the algebraic actions induce direct-sum weight decompositions of $A=\\mathbb C[X]$ and $B=\\mathbb C[Y]$ into nonnegative degrees, with every nonzero weight strictly positive.",
+      "id": "graded-coordinate-ring-convention",
+      "lean_fragment": "(gA : ℕ → Submodule ℂ A) (gB : ℕ → Submodule ℂ B)\n    [GradedAlgebra gA] [GradedAlgebra gB]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "On an element of weight $n$, the pullback by the action of $t\\in\\mathbb C^\\times$ is multiplication by $t^n$.",
+      "id": "alpha-weight-law",
+      "lean_fragment": "(∀ (t : ℂˣ) (n : ℕ) (a : A),\n      a ∈ gA n → α t a = (t : ℂ) ^ n • a) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "On an element of weight $n$, the pullback by the action of $t\\in\\mathbb C^\\times$ is multiplication by $t^n$.",
+      "id": "beta-weight-law",
+      "lean_fragment": "(∀ (t : ℂˣ) (n : ℕ) (b : B),\n      b ∈ gB n → β t b = (t : ℂ) ^ n • b) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The sets of complex points fixed by every element of the respective action are finite.",
+      "id": "alpha-fixed-points",
+      "lean_fragment": "Set.Finite {x : A →ₐ[ℂ] ℂ | ∀ (t : ℂˣ) (a : A), x (α t a) = x a} →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The sets of complex points fixed by every element of the respective action are finite.",
+      "id": "beta-fixed-points",
+      "lean_fragment": "Set.Finite {y : B →ₐ[ℂ] ℂ | ∀ (t : ℂˣ) (b : B), y (β t b) = y b} →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Equivalently, can one find such a $\\phi$ and an automorphism $h\\in\\operatorname{Aut}(X)$ satisfying $$h\\operatorname{Im}(\\alpha)h^{-1}=\\phi^{-1}\\operatorname{Im}(\\beta)\\phi?$$",
+      "id": "transport-isomorphism-and-existence",
+      "lean_fragment": "Nonempty (B ≃ₐ[ℂ] A) →\n    ∃ (φ : B ≃ₐ[ℂ] A) (h : A ≃ₐ[ℂ] A),",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Equivalently, can one find such a $\\phi$ and an automorphism $h\\in\\operatorname{Aut}(X)$ satisfying $$h\\operatorname{Im}(\\alpha)h^{-1}=\\phi^{-1}\\operatorname{Im}(\\beta)\\phi?$$",
+      "id": "conjugacy-range-equality",
+      "lean_fragment": "Set.range (fun t : ℂˣ => (h.symm.trans (α t)).trans h) =\n        Set.range (fun t : ℂˣ => (φ.symm.trans (β t)).trans φ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6705357a6af29bb5942a3b08429647f531acd8c5",
+  "reading": {
+    "en": {
+      "contribution": "The formalization records the geometric question as a coordinate-ring proposition. It compares the image subgroups, including for actions with a kernel, and leaves the truth of the proposition to a proof or disproof.",
+      "credit": "Darius Dramburg formulated Question Six dot Eight in Isomorphisms of graded semiconnected algebras, arXiv version one, Section Six, printed and PDF page eleven.",
+      "motivation": "Dramburg asks whether isomorphic complex affine varieties with positive-weight algebraic multiplicative group actions and finite fixed-point sets admit conjugate image subgroups after transport to one variety.",
+      "statement": "Let $X$ and $Y$ be affine varieties over $\\mathbb C$, equipped with algebraic multiplicative group actions $\\alpha:\\mathbb C^\\times\\to\\operatorname{Aut}(X)$ and $\\beta:\\mathbb C^\\times\\to\\operatorname{Aut}(Y)$ with strictly positive weights and finitely many fixed points each. If $X\\cong Y$ as varieties, does there exist an isomorphism of varieties $\\phi:X\\to Y$ such that the subgroups $\\operatorname{Im}(\\alpha)$ and $\\phi^{-1}\\operatorname{Im}(\\beta)\\phi$ are conjugate in $\\operatorname{Aut}(X)$? Equivalently, can one find such a $\\phi$ and an automorphism $h\\in\\operatorname{Aut}(X)$ satisfying $$h\\operatorname{Im}(\\alpha)h^{-1}=\\phi^{-1}\\operatorname{Im}(\\beta)\\phi?$$",
+      "title": "Dramburg’s question on conjugacy of positive-weight actions on affine varieties"
+    },
+    "zh": {
+      "contribution": "形式化用坐标环的分次、自同构和复点表达原问题，并比较两个群作用的整个像子群，保留作用可能有核的情形。",
+      "credit": "第六节问题六点八由 Darius Dramburg 在《Isomorphisms of graded semiconnected algebras》第一版 arXiv 预印本第十一页提出。",
+      "motivation": "论文询问带严格正权乘法群作用且不动点有限的复仿射簇在同构后，能否传输到同一簇并使两个作用的像子群共轭。",
+      "statement": "设 $X$ 和 $Y$ 是复数域 $\\mathbb C$ 上的仿射簇，分别具有严格正权且各自只有有限多个不动点的代数乘法群作用 $\\alpha:\\mathbb C^\\times\\to\\operatorname{Aut}(X)$ 和 $\\beta:\\mathbb C^\\times\\to\\operatorname{Aut}(Y)$。若 $X\\cong Y$ 作为代数簇同构，是否存在代数簇同构 $\\phi:X\\to Y$，使得子群 $\\operatorname{Im}(\\alpha)$ 与 $\\phi^{-1}\\operatorname{Im}(\\beta)\\phi$ 在 $\\operatorname{Aut}(X)$ 中共轭？等价地，是否存在这样的 $\\phi$ 和自同构 $h\\in\\operatorname{Aut}(X)$，满足 $$h\\operatorname{Im}(\\alpha)h^{-1}=\\phi^{-1}\\operatorname{Im}(\\beta)\\phi\\text{？}$$",
+      "title": "Dramburg 关于仿射簇上正权乘法群作用像子群共轭的问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-102352-37A2-ConjugacyOfPositiveWeightActionsOnAffineVarieties",
+  "review_scope": {
+    "boundary_cases": "Zero-weight invariant functions remain allowed, action kernels and arbitrary positive generator weights remain allowed, and the target adds neither faithfulness nor standardness to the source hypotheses.",
+    "correspondence": {
+      "conclusion": "The target existentially supplies the transported algebra isomorphism and an algebra automorphism, then equates the corresponding ranges, which expresses conjugacy of the two image subgroups.",
+      "correspondence": "Pullback reverses the direction of affine variety maps, so the equivalence from B to A represents the isomorphism from X to Y. The right range consists of the pullbacks of the beta image transported through that isomorphism. The left range consists of the pullbacks of the geometric conjugates when the algebra automorphism is chosen as the pullback of the inverse geometric conjugator.",
+      "definitions": "The README gives the affine varieties and their coordinate-ring grading conventions, while the target supplies commutative complex algebras, reducedness, finite type, and graded submodules.",
+      "hypotheses": "The target universally quantifies both actions and imposes the homogeneous pullback law at every natural weight, finite invariant homomorphism sets, and a nonempty algebra isomorphism type.",
+      "reviewer": "site-review-0VdFpXIv6uaPW8b7J9bbE0IE6pAZsvH7coTRXXy_1EU",
+      "scope": "The frozen target records the exact geometric question posed by Dramburg. He calls it the commutative reformulation of Question Six dot Six. That separately numbered question asks for a common integer bigrading under locally finite standard grading assumptions, while this question asks for image subgroup conjugacy for positive weights and finite fixed loci.",
+      "source_statement": "The frozen English and Chinese statements reproduce Dramburg Question Six dot Eight and preserve its existential question about conjugating image subgroups after choosing an isomorphism."
+    },
+    "dependencies": "The translation uses the contravariant affine coordinate-ring correspondence over the complex numbers, and the equivalence of an algebraic multiplicative group action with a grading by its character weights. Every element is a finite sum of homogeneous pieces, so the scalar law gives a pullback with Laurent polynomial dependence on the parameter. The fixed TrureTuring result refutes the separate Question Six dot One.",
+    "domains": "The source uses complex affine varieties, and the target uses Type-valued commutative complex algebras with nontrivial, reduced, finite-type instances and natural-number grading indices.",
+    "nonvacuity": "The point with its trivial action has a finite fixed locus. The affine line with its ordinary scaling has the origin as its whole-group fixed locus, so positive-dimensional examples also meet the hypotheses.",
+    "preparer": "site-publication-6705357a6af29bb5942a3b08429647f531acd8c5",
+    "reviewer": "site-review-0VdFpXIv6uaPW8b7J9bbE0IE6pAZsvH7coTRXXy_1EU",
+    "source_sha256": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7",
+    "target_digest": "ca8dc288ba70b4158eb1ed178d82690625e29d2421a3cdb5726a32d7c243b544"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Darius Dramburg"
+    ],
+    "locator": "Question Six dot Eight, Section Six, printed and PDF page eleven of the first arXiv version.",
+    "path": "README.md",
+    "prior_credit": "Darius Dramburg formulated the stated question in the cited preprint. The paper describes it as a reformulation in the commutative case.",
+    "revision": "6705357a6af29bb5942a3b08429647f531acd8c5",
+    "sha256": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7"
+  },
+  "source_digest": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7",
+  "sources": {
+    "README.md": {
+      "sha256": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ (A B : Type) [CommRing A] [CommRing B]\n    [Algebra ℂ A] [Algebra ℂ B] [Nontrivial A] [Nontrivial B]\n    [IsReduced A] [IsReduced B]\n    [Algebra.FiniteType ℂ A] [Algebra.FiniteType ℂ B]\n    (gA : ℕ → Submodule ℂ A) (gB : ℕ → Submodule ℂ B)\n    [GradedAlgebra gA] [GradedAlgebra gB]\n    (α : ℂˣ →* (A ≃ₐ[ℂ] A)) (β : ℂˣ →* (B ≃ₐ[ℂ] B)),\n    (∀ (t : ℂˣ) (n : ℕ) (a : A),\n      a ∈ gA n → α t a = (t : ℂ) ^ n • a) →\n    (∀ (t : ℂˣ) (n : ℕ) (b : B),\n      b ∈ gB n → β t b = (t : ℂ) ^ n • b) →\n    Set.Finite {x : A →ₐ[ℂ] ℂ | ∀ (t : ℂˣ) (a : A), x (α t a) = x a} →\n    Set.Finite {y : B →ₐ[ℂ] ℂ | ∀ (t : ℂˣ) (b : B), y (β t b) = y b} →\n    Nonempty (B ≃ₐ[ℂ] A) →\n    ∃ (φ : B ≃ₐ[ℂ] A) (h : A ≃ₐ[ℂ] A),\n      Set.range (fun t : ℂˣ => (h.symm.trans (α t)).trans h) =\n        Set.range (fun t : ℂˣ => (φ.symm.trans (β t)).trans φ)\n",
+    "state": "preparing",
+    "target_digest": "ca8dc288ba70b4158eb1ed178d82690625e29d2421a3cdb5726a32d7c243b544"
+  },
+  "target_id": "proposition"
+}

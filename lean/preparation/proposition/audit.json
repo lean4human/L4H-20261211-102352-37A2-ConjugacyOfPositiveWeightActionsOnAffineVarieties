@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The frozen convention uses reduced affine varieties and so allows reducible affine algebraic sets. The paper explicitly says irreducible in Example Six dot Seven but adds no such qualifier to Question Six dot Eight.",
+      "clause": "source-question-intro",
+      "conclusion": "The source asks a yes-or-no universal claim and the target expresses the positive answer as a proposition whose hypotheses imply the requested existential conclusion.",
+      "definitions": "The target begins with commutative rings, complex algebra structures, and nontriviality, faithfully providing coordinate-ring carriers for the two affine varieties.",
+      "dependencies": "This clause is anchored to the target declaration and depends only on the surrounding algebraic structures that later clauses spell out.",
+      "hypotheses": "The fragment binds both affine coordinate-ring structures and both monoid actions. The homogeneous scalar laws and finite fixed-point requirements for those same actions appear in the subsequent implications.",
+      "nonvacuity": "The complex polynomial ring in one variable with its standard weight-one generator and scaling action yields a positive-dimensional instance with a singleton fixed locus.",
+      "quantifiers": "The source introduces two varieties and two actions before asking the conditional question, and the target universally quantifies both carriers, structures, gradings, and actions before any implication.",
+      "scope_and_credit": "The source excerpt is the opening of Question Six dot Eight, credited to Darius Dramburg in the cited arXiv version and not to the unrelated Question Six dot One proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "No chosen initial isomorphism is fixed, so the target retains the source freedom to choose the transporting equivalence after seeing both actions.",
+      "clause": "source-question-conditional",
+      "conclusion": "The target concludes with an existential B-to-A equivalence and an A automorphism, exactly supplying the two maps needed by the source conjugacy formulation.",
+      "definitions": "The source uses affine variety isomorphisms and automorphism groups, while the target uses algebra equivalences in the opposite coordinate-ring direction.",
+      "dependencies": "The direction check uses the standard contravariance of coordinate rings, which is made explicit in the review scope correspondence field.",
+      "hypotheses": "The conditional antecedent is represented by the target nonempty algebra equivalence after all action and fixed-set hypotheses have been introduced.",
+      "nonvacuity": "The nonempty equivalence premise is the explicit nonvacuity witness for the source assumption that the two varieties are isomorphic.",
+      "quantifiers": "The source conditions on an arbitrary isomorphism type between X and Y and asks for existence of a suitable isomorphism, matching the target implication and later existential binders.",
+      "scope_and_credit": "This conditional is Question Six dot Eight on page eleven and is independent of the prior Question Six dot One split-ideal result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The target intentionally permits reducible reduced affine objects because the frozen README states reduced finite-type varieties and adds no irreducibility condition.",
+      "clause": "variety-domain-assumptions",
+      "conclusion": "These carrier hypotheses are prerequisites for interpreting the later grading, actions, invariant points, and algebraic equivalences, and they introduce no conclusion of their own.",
+      "definitions": "Nonempty reduced finite-type affine varieties are represented by nontrivial commutative finite-type complex algebras with IsReduced instances.",
+      "dependencies": "The coordinate-ring interpretation relies on finite generation and reducedness over the algebraically closed complex field, exactly as stated in the frozen assumptions.",
+      "hypotheses": "The target includes Nontrivial, IsReduced, Algebra over the complex numbers, and Algebra.FiniteType for each carrier, with no omitted paired condition.",
+      "nonvacuity": "The nontrivial finite-type complex algebra has a maximal ideal with residue field equal to the complex numbers, hence has a complex point. This makes the stated affine point interpretation valid.",
+      "quantifiers": "The frozen assumptions apply to both X and Y, and the target gives paired reducedness and finite-type instances for A and B under the same universal quantifiers.",
+      "scope_and_credit": "This clause is an explicit frozen convention rather than an imported theorem, and it carries the original author credit from Question Six dot Eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Natural indices allow the zero component and all positive components, and the README expressly allows invariant functions in weight zero.",
+      "clause": "graded-coordinate-ring-convention",
+      "conclusion": "This clause supplies the homogeneous pieces on which the later action equations are stated, preserving the source route from actions to coordinate-ring gradings.",
+      "definitions": "GradedAlgebra equips the ring with a multiplicative internal direct sum of submodules. Natural indices omit negative characters and include the weight zero component of invariant functions.",
+      "dependencies": "The grading clause is used by both action-weight clauses and is independent of the finite fixed-point encoding in the later clauses.",
+      "hypotheses": "Both gA and gB and both GradedAlgebra instances appear before the action laws, so the target does not leave either grading implicit.",
+      "nonvacuity": "A GradedAlgebra decomposition covers the coordinate rings used by the action laws, so the homogeneous equations are not vacuous declarations about unrelated submodules.",
+      "quantifiers": "The source describes both coordinate rings and their complete weight decompositions, and the target universally chooses both natural-indexed graded-submodule families.",
+      "scope_and_credit": "The graded-coordinate-ring translation is part of the frozen interpretation of Dramburg Question Six dot Eight and does not claim the Question Six dot One proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The natural weight zero case is retained, and no faithfulness assumption removes actions with kernels or common positive divisors among their weights.",
+      "clause": "alpha-weight-law",
+      "conclusion": "This law is precisely the coordinate-ring form of an algebraic multiplicative-group action having the nonnegative grading weights recorded in the README.",
+      "definitions": "The action is a monoid homomorphism into complex algebra equivalences, and scalar multiplication by the natural power gives the stated pullback action on a homogeneous element.",
+      "dependencies": "A finite homogeneous decomposition turns the scalar law for the first action into Laurent polynomial dependence on the multiplicative group parameter, which supplies algebraicity.",
+      "hypotheses": "The implication from membership in gA n to the weight equation is explicit, so every homogeneous component of the first grading is constrained by the action.",
+      "nonvacuity": "The equation applies to all elements in each graded piece and is not a mere existence condition for a selected homogeneous vector.",
+      "quantifiers": "The target quantifies every complex unit, natural weight, and element of A, then requires the weight equation whenever that element lies in gA n.",
+      "scope_and_credit": "The weight convention is taken from the frozen Question Six dot Eight assumptions and is not a proof or disproof supplied by the unrelated fixed upstream declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Weight zero and nonfaithful actions remain admissible for B for the same reasons as for A, and no standard grading requirement is added.",
+      "clause": "beta-weight-law",
+      "conclusion": "This law preserves the source requirement that both varieties carry algebraic multiplicative-group actions with strictly positive nonzero weights.",
+      "definitions": "The second action is a monoid homomorphism into B algebra equivalences, and the same scalar power law records its pullback on each homogeneous component.",
+      "dependencies": "The finite homogeneous decomposition in the second coordinate ring gives regular dependence on the multiplicative group parameter for beta, with the grade assignment of that ring.",
+      "hypotheses": "The implication from membership in gB n to the weight equation is present for every n and b, giving the exact paired condition required for Y.",
+      "nonvacuity": "The condition ranges over all elements of every selected graded piece, so it constrains the whole second coordinate-ring grading rather than a single example.",
+      "quantifiers": "The target quantifies every complex unit, natural weight, and element of B, then requires the weight equation whenever that element lies in gB n.",
+      "scope_and_credit": "The second action law belongs to the independent Question Six dot Eight target and is not covered by the fixed proof for Question Six dot One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The finite set predicate applies to the points fixed by the entire action. A single group element may fix a positive-dimensional locus without violating this hypothesis.",
+      "clause": "alpha-fixed-points",
+      "conclusion": "The finite set condition is an antecedent of the target implication, matching the source requirement rather than asserting a new property of the desired conjugacy.",
+      "definitions": "An algebra homomorphism from A to the complex numbers represents a complex affine point, and invariance under every alpha t is the coordinate-ring fixed-point condition.",
+      "dependencies": "This clause uses the first action and the complex algebra structure and is independent of the second action fixed-point clause.",
+      "hypotheses": "Set.Finite is applied to exactly the set of invariant complex algebra homomorphisms for alpha, with no extra smoothness or irreducibility hypothesis.",
+      "nonvacuity": "The point encoding is nonempty precisely when the corresponding affine coordinate ring has complex points, and finiteness is checked on the complete invariant set.",
+      "quantifiers": "The source asks for a finite fixed-point set for the first action, and the target quantifies every unit and every A element inside the invariant algebra-homomorphism set.",
+      "scope_and_credit": "The finite-fixed-point assumption is attributed to Dramburg Question Six dot Eight and has no support from the Question Six dot One proof artifact.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The common fixed-point set can contain multiple points, and the finiteness predicate imposes no bound on the fixed locus of an individual group element.",
+      "clause": "beta-fixed-points",
+      "conclusion": "The second finite-set condition is an antecedent of the target implication, preserving the source hypothesis for Y without changing the requested conclusion.",
+      "definitions": "An algebra homomorphism from B to the complex numbers represents a complex affine point, and invariance under every beta t is the coordinate-ring fixed-point condition.",
+      "dependencies": "This clause uses B, beta, and the complex algebra structure and is symmetric with the first action fixed-point clause.",
+      "hypotheses": "Set.Finite is applied to exactly the set of invariant complex algebra homomorphisms for beta, with the same scope and no omitted paired assumption.",
+      "nonvacuity": "The complete B-homomorphism set is used, so the condition counts all complex points fixed by the second action rather than only selected closed points.",
+      "quantifiers": "The source asks for a finite fixed-point set for the second action, and the target quantifies every unit and every B element inside the invariant algebra-homomorphism set.",
+      "scope_and_credit": "This finite-fixed-point clause is part of the independent Question Six dot Eight registration and cannot be discharged by the fixed Question Six dot One declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The target does not choose a pre-existing isomorphism, and it allows any algebra automorphisms h, matching the source choice of phi and h.",
+      "clause": "transport-isomorphism-and-existence",
+      "conclusion": "The existential binders supply the transporting isomorphism and conjugating automorphism requested by the source equivalent formulation.",
+      "definitions": "The B-to-A algebra equivalence is the contravariant coordinate-ring form of a variety isomorphism from X to Y, while h is the coordinate-ring form of an automorphism of X.",
+      "dependencies": "The equivalence from B to A is the pullback of the geometric isomorphism from X to Y. The inverse of the geometric conjugator can be pulled back to give the algebra automorphism witness.",
+      "hypotheses": "The nonempty equivalence type states exactly the existence of an underlying complex affine variety isomorphism. It adds no requirement to intertwine the actions in the antecedent.",
+      "nonvacuity": "The Nonempty premise rules out claiming a transport between unrelated coordinate rings and directly witnesses the source isomorphism assumption.",
+      "quantifiers": "The target first assumes a nonempty B-to-A algebra equivalence and then existentially binds a B-to-A equivalence phi and an A-to-A equivalence h.",
+      "scope_and_credit": "This is the conclusion of Question Six dot Eight, while Question Six dot One has a different ideal-splitting conclusion and a separate verified declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Using ranges preserves allowed action kernels and does not require an equality of parameterizations or a chosen reparameterization of the multiplicative group.",
+      "clause": "conjugacy-range-equality",
+      "conclusion": "The right composite is the pullback of the beta action transported to X. The left matches the displayed geometric conjugacy by taking the Lean automorphism as the pullback of the inverse geometric conjugator. Both sides are full ranges.",
+      "definitions": "In the order of application, the left composite applies the inverse algebra conjugator, then alpha, then the conjugator. The right applies the inverse pullback, then beta, then the pullback.",
+      "dependencies": "Affine pullback reverses compositions, and commutativity of the parameter group makes its pullback action a homomorphism. Equality of ranges is equivalent to equality of the corresponding transported image subgroups.",
+      "hypotheses": "All earlier action, grading, finite-point, and isomorphism hypotheses remain in scope, so the equality is asserted only under the complete source conditions.",
+      "nonvacuity": "Each range is formed from an actual monoid action and actual algebra equivalences, so the equality expresses a concrete subgroup relation.",
+      "quantifiers": "The equality compares the full ranges over every complex unit for the conjugated alpha and transported beta actions, rather than comparing only one parameter value.",
+      "scope_and_credit": "This equality is the formalized Question Six dot Eight conjugacy claim, and no fixed upstream statement is being presented as a solution for it.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a0037d8417f273658b91b5b8e3e5cdd0318bd8202a3a745b0041878cf4eea8e5",
+  "repository": "lean4human/L4H-20261211-102352-37A2-ConjugacyOfPositiveWeightActionsOnAffineVarieties",
+  "reviewer_operation": "site-review-0VdFpXIv6uaPW8b7J9bbE0IE6pAZsvH7coTRXXy_1EU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Question Six dot Eight on printed page eleven has two premises about the actions and one about the underlying isomorphism, followed by existence of a transport making both image subgroups conjugate. The frozen original statement and assumptions are covered by clauses for the complex affine domains, the two graded actions and their scalar laws, the separate finite common fixed-point sets, the underlying isomorphism premise, and the two witnesses and range equality. The right range uses affine pullback to transport the beta subgroup, and the left uses the pullback of the inverse geometric conjugator. The paper identifies the relation to Question Six dot Six, whose bigrading conclusion is separate. Question Six dot One and its fixed disproof do not occur as hypotheses or conclusions of the formal target.",
+  "source_digest": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7",
+  "target_id": "proposition"
+}

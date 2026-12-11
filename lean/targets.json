@@ -24,6 +24,30 @@
           "value": "该问题考察复仿射簇同构时，能否将具有严格正权和有限不动点集的代数乘法群作用传输到同一个簇上，使其像子群在该簇的自同构群中共轭。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero-weight invariant functions remain allowed, action kernels and arbitrary positive generator weights remain allowed, and the target adds neither faithfulness nor standardness to the source hypotheses.",
+        "correspondence": {
+          "conclusion": "The target existentially supplies the transported algebra isomorphism and an algebra automorphism, then equates the corresponding ranges, which expresses conjugacy of the two image subgroups.",
+          "correspondence": "Pullback reverses the direction of affine variety maps, so the equivalence from B to A represents the isomorphism from X to Y. The right range consists of the pullbacks of the beta image transported through that isomorphism. The left range consists of the pullbacks of the geometric conjugates when the algebra automorphism is chosen as the pullback of the inverse geometric conjugator.",
+          "definitions": "The README gives the affine varieties and their coordinate-ring grading conventions, while the target supplies commutative complex algebras, reducedness, finite type, and graded submodules.",
+          "hypotheses": "The target universally quantifies both actions and imposes the homogeneous pullback law at every natural weight, finite invariant homomorphism sets, and a nonempty algebra isomorphism type.",
+          "reviewer": "site-review-0VdFpXIv6uaPW8b7J9bbE0IE6pAZsvH7coTRXXy_1EU",
+          "scope": "The frozen target records the exact geometric question posed by Dramburg. He calls it the commutative reformulation of Question Six dot Six. That separately numbered question asks for a common integer bigrading under locally finite standard grading assumptions, while this question asks for image subgroup conjugacy for positive weights and finite fixed loci.",
+          "source_statement": "The frozen English and Chinese statements reproduce Dramburg Question Six dot Eight and preserve its existential question about conjugating image subgroups after choosing an isomorphism."
+        },
+        "dependencies": "The translation uses the contravariant affine coordinate-ring correspondence over the complex numbers, and the equivalence of an algebraic multiplicative group action with a grading by its character weights. Every element is a finite sum of homogeneous pieces, so the scalar law gives a pullback with Laurent polynomial dependence on the parameter. The fixed TrureTuring result refutes the separate Question Six dot One.",
+        "domains": "The source uses complex affine varieties, and the target uses Type-valued commutative complex algebras with nontrivial, reduced, finite-type instances and natural-number grading indices.",
+        "evidence": {
+          "audit_sha256": "af010dbca9543d52b0e8222356b894207bc7d6fa11c9301b0720027306e8ebb4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a0037d8417f273658b91b5b8e3e5cdd0318bd8202a3a745b0041878cf4eea8e5"
+        },
+        "nonvacuity": "The point with its trivial action has a finite fixed locus. The affine line with its ordinary scaling has the origin as its whole-group fixed locus, so positive-dimensional examples also meet the hypotheses.",
+        "preparer": "site-publication-6705357a6af29bb5942a3b08429647f531acd8c5",
+        "reviewer": "site-review-0VdFpXIv6uaPW8b7J9bbE0IE6pAZsvH7coTRXXy_1EU",
+        "source_sha256": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7",
+        "target_digest": "ca8dc288ba70b4158eb1ed178d82690625e29d2421a3cdb5726a32d7c243b544"
+      },
       "source": {
         "authors": [
           "Darius Dramburg"
@@ -34,7 +58,7 @@
         "revision": "6705357a6af29bb5942a3b08429647f531acd8c5",
         "sha256": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ca8dc288ba70b4158eb1ed178d82690625e29d2421a3cdb5726a32d7c243b544"
     }
   }
