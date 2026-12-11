@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-102352-37A2-ConjugacyOfPositiveWeightActionsOnAffineVarieties",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $X$ and $Y$ be affine varieties over $\\mathbb C$, equipped with algebraic multiplicative group actions $\\alpha:\\mathbb C^\\times\\to\\operatorname{Aut}(X)$ and $\\beta:\\mathbb C^\\times\\to\\operatorname{Aut}(Y)$ with strictly positive weights and finitely many fixed points each. If $X\\cong Y$ as varieties, does there exist an isomorphism of varieties $\\phi:X\\to Y$ such that the subgroups $\\operatorname{Im}(\\alpha)$ and $\\phi^{-1}\\operatorname{Im}(\\beta)\\phi$ are conjugate in $\\operatorname{Aut}(X)$? Equivalently, can one find such a $\\phi$ and an automorphism $h\\in\\operatorname{Aut}(X)$ satisfying $$h\\operatorname{Im}(\\alpha)h^{-1}=\\phi^{-1}\\operatorname{Im}(\\beta)\\phi?$$",
+          "title": "Dramburg’s question on conjugacy of positive-weight actions on affine varieties",
+          "value": "The question concerns whether isomorphism of complex affine varieties forces the images of positive-weight algebraic multiplicative group actions with finite fixed-point sets to be conjugate after transport to one variety."
+        },
+        "zh": {
+          "statement": "设 $X$ 和 $Y$ 是复数域 $\\mathbb C$ 上的仿射簇，分别具有严格正权且各自只有有限多个不动点的代数乘法群作用 $\\alpha:\\mathbb C^\\times\\to\\operatorname{Aut}(X)$ 和 $\\beta:\\mathbb C^\\times\\to\\operatorname{Aut}(Y)$。若 $X\\cong Y$ 作为代数簇同构，是否存在代数簇同构 $\\phi:X\\to Y$，使得子群 $\\operatorname{Im}(\\alpha)$ 与 $\\phi^{-1}\\operatorname{Im}(\\beta)\\phi$ 在 $\\operatorname{Aut}(X)$ 中共轭？等价地，是否存在这样的 $\\phi$ 和自同构 $h\\in\\operatorname{Aut}(X)$，满足 $$h\\operatorname{Im}(\\alpha)h^{-1}=\\phi^{-1}\\operatorname{Im}(\\beta)\\phi\\text{？}$$",
+          "title": "Dramburg 关于仿射簇上正权乘法群作用像子群共轭的问题",
+          "value": "该问题考察复仿射簇同构时，能否将具有严格正权和有限不动点集的代数乘法群作用传输到同一个簇上，使其像子群在该簇的自同构群中共轭。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Darius Dramburg"
+        ],
+        "locator": "Question Six dot Eight, Section Six, printed and PDF page eleven of the first arXiv version.",
+        "path": "README.md",
+        "prior_credit": "Darius Dramburg formulated the stated question in the cited preprint. The paper describes it as a reformulation in the commutative case.",
+        "revision": "6705357a6af29bb5942a3b08429647f531acd8c5",
+        "sha256": "840921261cd371075cc4b9520de053c57976be5096a65b69d92612aaf95bc5a7"
+      },
+      "state": "preparing",
+      "target_digest": "ca8dc288ba70b4158eb1ed178d82690625e29d2421a3cdb5726a32d7c243b544"
+    }
+  }
 }
